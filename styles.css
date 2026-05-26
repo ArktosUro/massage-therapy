@@ -1,0 +1,46 @@
+.navbar {
+  background-color: #ffffff;
+}
+
+.navbar .navbar-nav .nav-link {
+  color: #000000;
+}
+
+.img-fluid-1 {
+  height: 500px;
+  width: 500px;
+  object-fit: cover;
+}
+
+@media screen and (min-width: 768px) {
+  .navbar-brand {
+    margin-right: 0;
+    padding: 0 1.5rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .navbar .navbar-nav .nav-link {
+    padding: 0.5rem 2rem;
+  }
+  .container {
+    width: 80%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .hero div {
+    width: 50%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .about-us {
+    width: 50%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .contact {
+    max-width: 50%;
+  }
+}
